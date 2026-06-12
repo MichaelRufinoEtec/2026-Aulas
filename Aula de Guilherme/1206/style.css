@@ -1,0 +1,33 @@
+h1 {
+  color: blueviolet;
+}
+
+p {
+    color: cadetblue;
+}
+
+#primeiro-para {
+    color: blue;
+    background-color: beige;
+    font-size: 12px;
+}
+
+#segundo-para {
+    color: red;
+    background-color: black;
+    font-size: 14px;
+}
+
+#terceiro-para {
+    color: purple;
+    background-color: crimson;
+    font-size: 15px;
+}
+
+body {
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+  }
+
+
+
+
